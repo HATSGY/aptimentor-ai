@@ -52,7 +52,7 @@ aptimentor-ai/
 
 Clone the repository:
 
-git clone https://github.com/YOUR_USERNAME/aptimentor-ai.git
+git clone https://github.com/HATSGY/aptimentor-ai.git
 
 Navigate into the folder:
 
